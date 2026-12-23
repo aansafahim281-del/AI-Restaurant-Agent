@@ -37,11 +37,11 @@ AI Restaurant Agent/
 ├── .gitignore
 ├── README.md
 ├── TEST_CASES.md
-│
+├── AI-Restaurant-Agent-Demo.mp4
 └── Screenshots/
 ```
 
-*Note: The `.env` file and customer CSV data files are not included in GitHub for security and privacy.*
+*Note: The `.env` file and customer CSV data files are stored locally and are not uploaded to GitHub for security and privacy.*
 
 ## Installation and Setup
 
@@ -54,7 +54,7 @@ git clone https://github.com/aansafahim281-del/AI-Restaurant-Agent.git
 ### 2. Open the Project Folder
 
 ```bash
-cd "AI-Restaurant-Agent"
+cd AI-Restaurant-Agent
 ```
 
 ### 3. Create a Virtual Environment
@@ -91,16 +91,3 @@ Replace the example value with your actual Gemini API key.
 
 ```bash
 streamlit run app.py
-```
-
-The application will open in your web browser.
-
-## Data Storage
-
-The application uses CSV files to store information:
-
-- `orders.csv` — Stores customer food orders.
-- `reservations.csv` — Stores table reservations.
-- `complaints.csv` — Stores customer complaints.
-
-These files are generated locally when
